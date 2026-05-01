@@ -1,0 +1,83 @@
+.calculator
+{
+    flex: 1;
+    width: 300px;
+    margin: auto;
+    text-align: center;
+    padding: 40px 30px;
+    background-color: orange;
+    border-radius: 30px;
+    border:10px black;
+    margin-right: 40px;
+}
+
+input
+{
+    width: 100%;
+    height: 50px;
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    text-align: end;
+    color: aliceblue;
+}
+
+.buttons
+{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+button
+{
+    padding: 20px;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+.calculator-desk
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 40px;
+    flex-wrap: wrap;
+}
+
+.history
+{
+    flex: 1;
+    max-width: 300px;
+}
+
+@media (max-width: 768px) {
+    .calculator-desk {
+        flex-direction: column; /* Вертикальное расположение */
+        align-items: center; /* Центрирование элементов */
+    }
+
+    .calculator {
+        margin-right: 0; /* Убираем отступ справа */
+        margin-bottom: 20px; /* Добавляем отступ снизу */
+        width: 100%; /* Полная ширина калькулятора */
+    }
+
+    .history {
+        max-width: 100%; /* История занимает полную ширину */
+    }
+}
+
+/* Медиа-запрос для экранов шириной 480px и меньше */
+@media (max-width: 480px) {
+    .calculator {
+        font-size: 0.9em; /* Уменьшаем размер шрифта в калькуляторе */
+    }
+
+    .history h3 {
+        font-size: 1.2em; /* Уменьшаем размер заголовка в истории */
+    }
+
+    .history li {
+        padding: 6px 3px; /* Уменьшаем отступы для элементов списка */
+    }
+}
